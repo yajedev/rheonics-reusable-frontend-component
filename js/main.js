@@ -4,6 +4,7 @@ const container = document.getElementById("posts-container");
 const empty = document.getElementById("empty");
 const buttons = document.querySelectorAll("[data-filter]");
 
+/* Component */
 const createPostCard = (item) => {
   const col = document.createElement("div");
   col.className = "col-12 col-md-4 col-lg-3";
@@ -35,11 +36,12 @@ const createPostCard = (item) => {
   return col;
 };
 
-
+/* Posts state */
 const toggleEmptyState = (isEmpty) => {
   empty.classList.toggle("d-none", !isEmpty);
 };
 
+/* Render Posts */
 const render = (data) => {
   container.innerHTML = "";
 
