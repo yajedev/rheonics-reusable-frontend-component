@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "type": "article",
+    "title": "Understanding Viscosity Measurement in Process Industries",
+    "excerpt": "Learn how inline viscosity measurement improves process control and product consistency.",
+    "image": "./assets/2025_aiche_annual_meeting_banner.webp",
+    "alt": "Rheonics promotional banner as an exhibitor at the 2025 AIChE Annual Meeting in Boston, showcasing process control instruments.",
+    "url": "#"
+  },
+  {
+    "id": 2,
+    "type": "video",
+    "title": "How Inline Density Sensors Work",
+    "excerpt": "A visual explanation of resonating sensor technology used in real-time density measurement.",
+    "image": "./assets/cheese-expo-banner.webp",
+    "alt": "Rheonics stand 349 banner for Cheese Expo, showing an industrial inline density sensor display panel.",
+    "url": "#"
+  },
+  {
+    "id": 3,
+    "type": "article",
+    "title": "Improving Quality Control in Chemical Processing",
+    "excerpt": "Explore how real-time monitoring reduces waste and improves batch consistency.",
+    "image": "./assets/curd-production-viscosity-thumbnail.webp",
+    "alt": "Industrial stainless steel vat mixing and processing cheese curd in a food production facility.",
+    "url": "#"
+  },
+  {
+    "id": 4,
+    "type": "video",
+    "title": "Calibration Guide for Inline Sensors",
+    "excerpt": "Step-by-step guide to calibrating rheological measurement devices.",
+    "image": "./assets/calibration-guide-inline-sensors.webp",
+    "alt": "Close-up of a technician calibrating a Rheonics inline rheological measurement sensor in a laboratory setting.",
+    "url": "#"
+  },
+  {
+    "id": 5,
+    "type": "article",
+    "title": "Real-Time Monitoring in Food & Beverage Production",
+    "excerpt": "How inline measurement improves consistency in food manufacturing processes.",
+    "image": "", 
+    "alt": "",
+    "url": "#"
+  }
+]
